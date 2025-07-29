@@ -1,1 +1,1 @@
-Welcome to the freedoom-badass-edition wiki!
+welcome to the freedoom bad*ss edition wiki
