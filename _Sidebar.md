@@ -1,0 +1,1 @@
+[join the official discord](https://discord.gg/Rb6DyWyNXV)
