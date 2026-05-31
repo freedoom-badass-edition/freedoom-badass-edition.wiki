@@ -11,12 +11,16 @@ take out the middle man and just punch bullets instead of using a dinky pistol
 ![dsfdc shotgun](https://raw.githubusercontent.com/freedoom-badass-edition/freedoom-badass-edition/refs/heads/main/sprites/misc/shtsa0.png)
 the d(umbass)s(hit)f(uck)d(ick)c(ock) shotgun mark 3 is a refined version of the earlier jamming models, this one now jams and unjams multiple times with the pull of the trigger to fire a gigantic blast of lead
 ### overcharged minigun
-this beefed up bastard is capable to tear through weaker enemies like butter and even bruisers if you have the ammo for it
+![overcharged minigun](https://raw.githubusercontent.com/freedoom/freedoom/refs/heads/master/sprites/chgga0.png)
+this beefed up bastard is capable to tear through weaker enemies like butter and even big mean baddies if you have the ammo for it
 ### duper shotgun
-a double barrel shotgun that is catridge fed and has a capacity of 6 rounds, shreds everything, however the reload time is long
+![duper shotgun](https://raw.githubusercontent.com/freedoom/freedoom/refs/heads/master/sprites/sht2a0.png)
+a double barrel shotgun that is catridge fed and has a capacity of 6 rounds, which causes it to shred mostly everything, however the reload time is long
 ### sawsaw
+![sawsaw](https://raw.githubusercontent.com/freedoom/freedoom/refs/heads/master/sprites/sawgc0.png)
 this saw takes nitroglycerin instead of regular oil, requires a good pull, once it starts up every single monster within your vicinity should be torn to shreds
 ### overcharged plasma rifle model v1
+![overcharged plasma rifle model v1](https://raw.githubusercontent.com/freedoom/freedoom/refs/heads/master/sprites/plsga0.png)
 this secret government project has the power to wipe an entire open area clean, but you must be careful to not atomize your ass
 ### fucket launcher
 ![fucket launcher](https://raw.githubusercontent.com/freedoom-badass-edition/freedoom-badass-edition/refs/heads/main/sprites/nukes/misma0.png)
