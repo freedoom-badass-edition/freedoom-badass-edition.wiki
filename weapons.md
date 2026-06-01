@@ -26,12 +26,14 @@ this secret government project has the power to wipe an entire open area clean, 
 ![fucket launcher](https://raw.githubusercontent.com/freedoom-badass-edition/freedoom-badass-edition/refs/heads/main/sprites/nukes/misma0.png)
 fire your fellow dead fuckets instead of tossing them like a grenade and watch them not explode until you shoot them
 ### sbfkag
-this weapon is a beefier and less war crime-y prototype of the overcharged plasma rifle model v1, it fires a bunch of random shit at once and that's it
+![sbfkag](https://raw.githubusercontent.com/freedoom/freedoom/refs/heads/master/sprites/bfgga0.png)
+this weapon is a beefier and less war crime-y prototype of the overcharged plasma rifle model v1, it fires a bunch of random shit at once and that's it. who knows what this acronym stands for
 ## spanish weaponry
 ### spanish pistol
 ![spanish pistol](https://raw.githubusercontent.com/freedoom-badass-edition/freedoom-badass-edition/refs/heads/main/sprites/spanishsailor/pssgb0.png)
 the standard-issue weapon of the spanish sailor, it fires two bullets at once and has a high rate of fire, you can even go around pistol whipping if you wish
 ### auto shotgun
+![auto shotgun](https://raw.githubusercontent.com/freedoom/freedoom/refs/heads/master/sprites/shtga0.png)
 awww yeah. good at clearing low tier enemies, but struggles with the boss monsters
 
 
