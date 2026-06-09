@@ -1,4 +1,3 @@
-# weapons
 ## base weaponry
 ### bad*ss fist
 ![bad*ss fist](https://raw.githubusercontent.com/freedoom-badass-edition/freedoom-badass-edition/refs/heads/main/sprites/hands/OIJGC0.png)
