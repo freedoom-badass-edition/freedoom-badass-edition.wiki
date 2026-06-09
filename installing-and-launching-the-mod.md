@@ -1,5 +1,3 @@
-# installing and launching the mod
-
 ### prerequisites
 
 - functioning brain
