@@ -1,4 +1,4 @@
-\*not in any map part of the bad\*ss map pack yet but can be fought playing on the bad\*ssery variety difficulty
+\* bad\*ssery variety difficulty exclusive
 
 ### shtjtjgtn zombo\*
 whatever you do, keep your distance from these dsfdc shotgun-toters; you may take significant damage, but it's better than dying right then and there to one of them
@@ -18,7 +18,7 @@ matribites that got bored of motherhood and decided to instead spit out fuckets 
 
 mcdonald's hardly exists anymore so
 
-### The Nuker
+### the nuker
 [well](https://github.com/freedoom-badass-edition/freedoom-badass-edition/wiki/weapons#overcharged-plasma-rifle-model-v1)
 
 mostly secret
@@ -27,6 +27,6 @@ somehow, someway, the enemy had managed to confiscate an overcharged plasma rifl
 
 good thing that the most viable strategy against it is simply letting it be hoist by its own petard while hiding away from the vicinity of said petard
 
-### Big Timmy
+### big
 
-or as he is more formally known as, Timothy Timothy Sr.
+or as he is more formally known as, timothy timothy sr.
