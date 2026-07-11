@@ -1,5 +1,8 @@
 \* bad\*ssery variety difficulty exclusive
 
+### 500 bullets\*
+pistol zombies that actually learn how to hold a gun properly and shoot an extremly fine 500 bullets at you, even a sliver of them shooting at you **will** kill you.
+
 ### shtjtjgtn zombo\*
 whatever you do, keep your distance from these dsfdc shotgun-toters; you may take significant damage, but it's better than dying right then and there to one of them
 
