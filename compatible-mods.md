@@ -10,7 +10,7 @@ works, but has notable anomalies or jank
 * [Madness Untitled](https://github.com/Saver310/MadnessUntitled) (works somewhat)
 * [Brutal FreeDoom GZD](https://www.moddb.com/mods/brutal-freedoom-gzd) (it's very janky and the shaking overuse is awful)
 
-## compatible, but not really reccomendable
+## ass
 for lacking in bad*ssery one way or another
 * Brutal Doom (turns the game into plain ass bd, lame)
 * VietDoom (see above, and no, the campaign doesn't have bad*ss weapons)
