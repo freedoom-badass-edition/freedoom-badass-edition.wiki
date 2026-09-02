@@ -1,6 +1,9 @@
 ## fully compatible
 works perfectly without any notable anomalies
 * mods that target universal compatibility
+* zdoom skins
+* * [Ace Deathshead in Doom](https://github.com/Saver310/Deathshead-in-Doom)
+* * [Spot in Doom](https://github.com/Tofi-Dev/Spot-In-Doom)
 
 ## compatible
 works, but has notable anomalies or jank
