@@ -13,12 +13,12 @@ works, but has notable anomalies or jank
 * [Madness Untitled](https://github.com/Saver310/MadnessUntitled) (works somewhat)
 * [Brutal FreeDoom GZD](https://www.moddb.com/mods/brutal-freedoom-gzd) (it's very janky and the shaking overuse is awful)
 
-## ass
-for lacking in bad*ssery one way or another
+## not bad*ss
+for lacking in bad*ssery one way or another, at the very least the mappack works
 * Brutal Doom (turns the game into plain ass bd, lame)
-* VietDoom (see above, and no, the campaign doesn't have bad*ss weapons)
-* Samsara Reincarnation (no bad*ss weaponry and not balanced for the mappack)
+* VietDoom (turns the game into plain ass vd, lame)
+* Samsara Reincarnation (no bad*ss weaponry)
 
 ## incompatible
 does not work at all or a majority of the stuff doesn't work or show up
-* Atomic Attack (weapon selection is broken)
+* Atomic Attack (weapon selection is broken, don't bother)
