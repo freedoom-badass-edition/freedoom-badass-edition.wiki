@@ -2,7 +2,7 @@
 welcome to official wiki of the freedoom bad*ss edition project
 
 * [[installing and launching the mod]]
-* [[the story..?]]
+* [[the story so far?]]
 * [[weapons]]
 * [[monsters]]
 * [[levels]]
