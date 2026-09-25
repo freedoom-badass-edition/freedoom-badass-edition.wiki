@@ -1,1 +1,0 @@
-after attempting to destroy the jaws of defeat and ultimately failing, you get transported way back to the hydroelectric plant, except to find out that something has gone very, VERY wrong
