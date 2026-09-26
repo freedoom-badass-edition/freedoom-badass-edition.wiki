@@ -22,3 +22,4 @@ for lacking in bad*ssery one way or another, at the very least the mappack works
 ## incompatible
 does not work at all or a majority of the stuff doesn't work or show up
 * Atomic Attack (weapon selection is broken, don't bother)
+* Blue Bastards, unfortunately
