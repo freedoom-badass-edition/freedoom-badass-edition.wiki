@@ -6,4 +6,4 @@ the bigger issue at hand, though, is that you can't remember your name, so befor
 
 you also notice that you have no pistol, only one bullet instead of five clips, and a miniature of yourself
 
-whatever is up with wherever you've ended up in, it's at least looking like a break from the same 30 areas and 9 weapons over and over again
+whatever is up with wherever you've ended up in, it's at least looking like a break from the same 32 areas and 9 weapons over and over again
