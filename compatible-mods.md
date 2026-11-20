@@ -2,8 +2,8 @@
 works perfectly without any notable anomalies
 * mods that target universal compatibility
 * zdoom skins
-* * [Ace Deathshead in Doom](https://github.com/Saver310/Deathshead-in-Doom)
-* * [Spot in Doom](https://github.com/Tofi-Dev/Spot-In-Doom)
+    - [Ace Deathshead in Doom](https://github.com/Saver310/Deathshead-in-Doom)
+    - [Spot in Doom](https://github.com/Tofi-Dev/Spot-In-Doom)
 
 ## compatible
 works, but has notable anomalies or jank
@@ -14,7 +14,7 @@ works, but has notable anomalies or jank
 * [Brutal FreeDoom GZD](https://www.moddb.com/mods/brutal-freedoom-gzd) (it's very janky and the shaking overuse is awful)
 
 ## not bad*ss
-for lacking in bad*ssery one way or another, at the very least the mappack works
+for lacking in bad*ssery one way or another, at the very least the mappack working
 * Brutal Doom (turns the game into plain ass bd, lame)
 * VietDoom (turns the game into plain ass vd, lame)
 * Samsara Reincarnation (no bad*ss weaponry)
