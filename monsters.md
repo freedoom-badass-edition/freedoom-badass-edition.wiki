@@ -31,3 +31,8 @@ they have green blood so at least you can tell them apart
 you know, from this mod's TITLEPIC
 
 spazzes around to try and make using projectiles on it as hard as possible and spits out exactly 36 trilobite balls every time it attacks or flinches in pain
+
+### assault tripiss
+it wants you dead just because you wanted to intrude in its made out of piss domain for whatever reason
+
+is it the soul jar of a urinomancer lich? is it the god of bodily functions in the "flesh"? who cares, who knows, killing it gives you the way out and that's that
